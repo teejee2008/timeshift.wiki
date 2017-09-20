@@ -1,8 +1,7 @@
-* [Installation](Installation.md)
+* [Installation](Installation)
 
-* [Un-Installation](UnInstallation.md)
+* [Un-Installation](UnInstallation)
 
-* [Supported System Configurations](Supported-Systems.md)
+* [Supported System Configurations](Supported-Systems)
 
   ​
-
