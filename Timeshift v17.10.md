@@ -1,0 +1,45 @@
+# What's New
+
+![](images/main_window.png)
+
+### Home Directories Excluded by Default
+
+Previous versions of Timeshift would backup and restore hidden files and directories in user's home. These directories sometimes contain large amounts of data (such as in ``~/.steam``) and waste space on the snapshot device.
+
+Starting with this release, the entire contents of home directories will be excluded by default. Any data to be included from home directories must be explicitly selected from the *Settings* window.
+
+A new tab named ***Users*** was added to *Settings* window. It displays the list of users on the system and provides an option to ***Include hidden items*** or ***Include everything*** from the home directory. Both options are unchecked by default for all users. Selecting an option on this tab adds/removes filters on the ***Filters*** tab. You can edit filters directly from the *Filters* tab if you need more control.
+
+![](images/settings_users.png)
+
+![](images/settings_filters.png)
+
+In BTRFS mode, the ***@home*** subvolume will be skipped by default during backup. If required, it should be included explicitly from *Settings > Users*.
+
+![](images/settings_users_btrfs.png)
+
+### Wayland Support
+
+Timeshift can now be used in a Wayland session on Fedora and other distributions. A work-around was added to the timeshift-launcher script to enable the application to work.
+
+### Improvements for Encrypted Home
+
+Previous versions of Timeshift would copy the decrypted contents of home directory to the backup location. This was a security risk since it made the decrypted contents available outside the user's home directory.
+
+Starting with this release, only the encrypted files in ```/home/.ecryptfs/$USER``` will be saved to the backup location. This ensures that files remain encrypted and cannot be decrypted by anyone who has access to the snapshot data.
+
+Since home directories are excluded by default, the encrypted files need to be included for each user (if desired) by selecting the *Include everything* option from *Settings > Users*.
+
+### Other Changes
+
+* [Fixed] Hide the Exclude Apps page if there are no app configs to exclude in snapshot
+* [Fixed] Message dialog was unreadable when timeshift-gtk was started without admin access on a system with newer version of GTK+
+* [Fixed] Snapshots were saved to root device if the selected backup device was not available.
+* [Fixed] Build error with valac-0.36
+* Included a default configuration file in ```/etc/default/timeshift.json```
+* Removed unnecessary dependency on *libxml2* and *libsoup*
+* Added support for window progress in Cinnamon 3.6 desktop using libxapp
+* Scheduled tasks will be added only after user clicks *Next* on *Schedule* page. Tasks will not be added if user quits the setup wizard without clicking *Next* on the Schedule page.
+* Use symbolic icons in toolbar for better contrast with light and dark GTK themes
+* Added updated translations from Launchpad
+
