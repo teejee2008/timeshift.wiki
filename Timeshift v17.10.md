@@ -32,14 +32,19 @@ Since home directories are excluded by default, the encrypted files need to be i
 
 ### Other Changes
 
-* [Fixed] Hide the Exclude Apps page if there are no app configs to exclude in snapshot
+* [Added] Support for BTRFS systems with @ on BTRFS volume and /home mounted on non-BTRFS partition
+* [Added] Support for window progress in Cinnamon 3.6 using libxapp
+* [Added] Install a default configuration file in ```/etc/default/timeshift.json```
 * [Fixed] Message dialog was unreadable when timeshift-gtk was started without admin access on a system with newer version of GTK+
-* [Fixed] Snapshots were saved to root device if the selected backup device was not available.
+* [Fixed] Snapshots were saved to root device if the selected backup device was not available
+* [Fixed] App does not start under Wayland session on Fedora
+* [Fixed] Inverted mouse cursor was displayed for some cursor themes on KDE and GTK
 * [Fixed] Build error with valac-0.36
-* Included a default configuration file in ```/etc/default/timeshift.json```
-* Removed unnecessary dependency on *libxml2* and *libsoup*
-* Added support for window progress in Cinnamon 3.6 desktop using libxapp
-* Scheduled tasks will be added only after user clicks *Next* on *Schedule* page. Tasks will not be added if user quits the setup wizard without clicking *Next* on the Schedule page.
-* Use symbolic icons in toolbar for better contrast with light and dark GTK themes
-* Added updated translations from Launchpad
+* [Fixed] Build error with libvte-2.91 on Debian 9
+* [Fixed] Scheduled tasks will be added only after user clicks *Next* on *Schedule* page. Tasks will not be added if user quits the setup wizard without clicking *Next* on the Schedule page.
+* [Fixed] Use symbolic icons in toolbar for better contrast with light and dark GTK themes
+* [Removed] Removed the Exclude Apps page in restore wizard
+* [Removed] Unnecessary dependency on *libxml2* and *libsoup*
+* [Updated] Improved installer; More robust and supports more systems
+* [Updated] Added new translations by Linux Mint translation teams
 
