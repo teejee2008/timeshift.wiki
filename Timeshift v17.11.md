@@ -42,7 +42,7 @@ sudo sh timeshift*i386.run
 You can contribute to this project in various ways:
 
 * Submitting ideas, and reporting issues in the [tracker](https://github.com/teejee2008/timeshift/issues)
-* Translating this application to other languages
+* [Translating](https://translations.launchpad.net/linuxmint/latest/+pots/timeshift) this application to other languages
 * Contributing code changes by fixing issues and submitting a pull request
 * Making a donation via PayPal or bitcoin, or signing-up as a patron on Patreon
 
