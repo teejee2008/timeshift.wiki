@@ -4,29 +4,27 @@
 
 The rsync log viewer was updated to make it easier to use.
 
-![](images/log_menu_items.png)
+![](images/v18.2/log_menu_items.png)
 
 The **Create** log shows files which were created or changed since the previous snapshot.
 
-![](images/log_create_log.png)
+![](images/v18.2/log_create_log.png)
 
 The **Restore** log shows files which were created, deleted or changed on the system when the snapshot was restored. Restore log is created only after a snapshot is restored.
 
-![](images/log_restore_log.png)
+![](images/v18.2/log_restore_log.png)
 
 ### Restore Preview for Rsync Snapshots
 
 Restoring an Rsync snapshot now displays the list of actions that will be executed on restore.
 
+![](images/v18.2/restore_compare.png)
 
-
-![](images/restore_compare.png)
-
-![](images/restore_preview.png)
+![](images/v18.2/restore_preview.png)
 
 Review the list carefully and click **Next** to continue, or click **Close** to cancel.
 
-![](images/restore_summary.png)
+![](images/v18.2/restore_summary.png)
 
 ## Installation
 
