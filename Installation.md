@@ -19,4 +19,4 @@ DEB packages are available on [Releases](https://github.com/teejee2008/timeshift
 
 Timeshift has been tested to work on Ubuntu and Debian-based distributions. 
 
-It has been packaged for other distributions as well like Fedora, Manjaro, etc. Please check your distro repositories for the package. You may face issues using it on Arch-based distributions like Manjaro, and RPM-based distributions like Fedora and RedHat. Always use the official packages provided by your Linux distribution as they may have additional patches required for it to work correctly.
+It has been packaged for other distributions as well like Fedora, Manjaro, etc. Please check your distro repositories for the **timeshift** package. You may face issues using it on Arch-based distributions like Manjaro, and RPM-based distributions like Fedora and RedHat. Always use the official packages provided by your Linux distribution as they may have additional patches required for it to work correctly.
