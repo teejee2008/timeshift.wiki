@@ -6,10 +6,6 @@
 
 [![](images/PayPal.png)](https://www.paypal.com/cgi-bin/webscr?business=teejeetech@gmail.com&cmd=_xclick&currency_code=USD&amount=10&item_name=Timeshift%20Donation)  
 
-**Patreon** ~ You can also sign up as a sponsor on [Patreon.com](https://www.patreon.com/teejeetech). As a patron you will get access to beta releases of new applications that I'm working on. You will also get news and updates about new features that are not published elsewhere.
-
-[![](images/patreon.png)](https://www.patreon.com/bePatron?u=3059450)
-
 **Bitcoin** ~ You can send bitcoins at this address or by scanning the QR code below:
 
 ```1KdEyJjkuEW8aZWjenf4x5uEeHo9VTYqio```
